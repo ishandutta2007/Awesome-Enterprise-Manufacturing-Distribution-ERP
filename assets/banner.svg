@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="Awesome Enterprise Manufacturing and Distribution ERP Banner">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1c"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+
+    <radialGradient id="orb-blue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orb-emerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+
+    <filter id="text-shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#000000" flood-opacity="0.85"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="280" rx="14" fill="url(#bg-grad)"/>
+  <rect width="900" height="280" rx="14" fill="url(#grid)" opacity="0.6"/>
+
+  <!-- Animated Ambient Orbs (Background Layer) -->
+  <circle cx="150" cy="70" r="130" fill="url(#orb-blue)">
+    <animate attributeName="cx" values="150;190;150" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="70;95;70" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="760" cy="210" r="140" fill="url(#orb-emerald)">
+    <animate attributeName="cx" values="760;720;760" dur="14s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="210;185;210" dur="11s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Supply-Chain / IIoT Flow Lines (Background Layer, low opacity) -->
+  <g stroke-width="1.5" fill="none" opacity="0.35">
+    <path d="M 40 235 L 180 235 L 220 205 L 420 205 L 460 235 L 680 235 L 720 205 L 860 205" stroke="#38bdf8" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" from="32" to="0" dur="2.5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 40 45 L 200 45 L 240 70 L 660 70 L 700 45 L 860 45" stroke="#818cf8" stroke-dasharray="6 10">
+      <animate attributeName="stroke-dashoffset" from="0" to="32" dur="3.5s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Pulsing Nodes (Background Layer) -->
+  <g opacity="0.65">
+    <circle cx="180" cy="235" r="4" fill="#38bdf8">
+      <animate attributeName="r" values="3;6;3" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="420" cy="205" r="4" fill="#818cf8">
+      <animate attributeName="r" values="3;6;3" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="680" cy="235" r="4" fill="#34d399">
+      <animate attributeName="r" values="3;6;3" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Guaranteed Foreground, Never Obscured) -->
+  <g filter="url(#text-shadow)">
+    <!-- Top Pill -->
+    <rect x="330" y="34" width="240" height="24" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="450" y="50" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600" letter-spacing="1.2" fill="#38bdf8">
+      INDUSTRIAL &amp; SUPPLY CHAIN ECOSYSTEM
+    </text>
+
+    <!-- Main Title -->
+    <text x="450" y="112" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="28" font-weight="800" fill="#f8fafc">
+      Awesome Enterprise Manufacturing
+    </text>
+    <text x="450" y="148" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="28" font-weight="800" fill="url(#accent-grad)">
+      &amp; Distribution ERP
+    </text>
+
+    <!-- Subtitle -->
+    <text x="450" y="184" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="500" fill="#cbd5e1">
+      Curated SaaS Platforms &amp; Open-Source Projects • BOM • MRP • WMS • MES • IIoT
+    </text>
+  </g>
+
+  <!-- Bottom Feature Pills (Static Foreground) -->
+  <g font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0" text-anchor="middle">
+    <rect x="175" y="218" width="95" height="24" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+    <text x="222" y="234">BOM &amp; MRP</text>
+
+    <rect x="285" y="218" width="95" height="24" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+    <text x="332" y="234">Shop-Floor MES</text>
+
+    <rect x="395" y="218" width="110" height="24" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+    <text x="450" y="234">Multi-Site WMS</text>
+
+    <rect x="520" y="218" width="95" height="24" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+    <text x="567" y="234">IIoT &amp; PLC</text>
+
+    <rect x="630" y="218" width="95" height="24" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+    <text x="677" y="234">Cost Accounting</text>
+  </g>
+</svg>
