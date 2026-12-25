@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Sage X3](https://sage.com)**  
-
-  Enterprise ERP engineered for process and discrete manufacturing, distribution, and supply chain management with multi-site, multi-currency, and batch/lot traceability capabilities.
-
-
-
-- **[Oracle NetSuite (Manufacturing & Wholesale Distribution)](https://netsuite.com)**  
-
-  Cloud ERP suite uniting demand planning, work order management, multi-location WMS inventory, order fulfillment, and real-time financial consolidation.
-
-
-
-- **[SAP S/4HANA Cloud (Manufacturing & Supply Chain)](https://sap.com)**  
-
-  Industry-benchmark enterprise ERP offering live MRP, Integrated Business Planning (IBP), Extended Warehouse Management (EWM), and digital manufacturing execution.
-
-
-
-- **[Microsoft Dynamics 365 Supply Chain Management](https://microsoft.com)**  
-
-  Cloud ERP and supply chain platform combining AI-driven demand forecasting, discrete/process/lean manufacturing, automated warehouse execution, and asset maintenance.
-
-
-
-- **[Acumatica Manufacturing & Distribution Edition](https://acumatica.com)**  
-
-  Cloud-native ERP featuring integrated BOM/routing, MRP, production scheduling, barcoded warehouse management, and unlimited-user consumption pricing.
-
-
-
-- **[Infor CloudSuite Industrial (SyteLine) & Distribution](https://infor.com)**  
-
-  Purpose-built cloud ERP tailored for complex engineer-to-order (ETO) and configure-to-order (CTO) manufacturers and wholesale distributors.
-
-
-
-- **[Epicor Kinetic](https://epicor.com)**  
-
-  Cloud ERP built specifically for make-to-order and discrete manufacturers featuring visual scheduling boards, MES shop-floor data collection, and CPQ product configurators.
-
-
-
-- **[IFS Cloud](https://ifs.com)**  
-
-  Composable enterprise ERP, Enterprise Asset Management (EAM), and Field Service Management (FSM) suite designed for aerospace, defense, energy, and heavy manufacturing.
-
-
-
-- **[QAD Adaptive ERP](https://qad.com)**  
-
-  Cloud manufacturing and supply chain ERP tailored for automotive, life sciences, consumer goods, and industrial manufacturers with global EDI and quality compliance.
-
-
-
-- **[Plex Smart Manufacturing Platform (by Rockwell Automation)](https://plex.com)**  
-
-  Cloud-native Manufacturing Execution System (MES) and ERP uniting real-time machine-level PLC integration, quality management (QMS), inventory tracking, and financials.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft Dynamics 365 Supply Chain Management](https://microsoft.com)** | Cloud ERP and supply chain platform combining AI-driven demand forecasting, discrete/process/lean manufacturing, automated warehouse execution, and asset maintenance. | **$210/user/mo** (Standard; 20-user minimum); Premium at $300/user/mo | **30-day free trial** (provisioned via Microsoft 365 / Power Platform Admin Center with demo data; no forever-free plan) | **$331.8B** annual revenue (Microsoft, FY 2026) |
+| **[Oracle NetSuite (Manufacturing & Wholesale Distribution)](https://netsuite.com)** | Cloud ERP suite uniting demand planning, work order management, multi-location WMS inventory, order fulfillment, and real-time financial consolidation. | **$999/mo base platform fee** + **$99/user/mo** (full access; typically 10-user minimum) | **No self-service free trial or free tier** (guided demos & temporary partner-led sandbox environments only) | **$67.4B** annual revenue (Oracle, FY 2026) |
+| **[SAP S/4HANA Cloud (Manufacturing & Supply Chain)](https://sap.com)** | Industry-benchmark enterprise ERP offering live MRP, Integrated Business Planning (IBP), Extended Warehouse Management (EWM), and digital manufacturing execution. | **~$295/user/mo** (entry Public Edition / GROW with SAP; typically 15-user minimum) | **14-day free trial** (pre-configured Public Edition with sample data & guided tours; no forever-free plan) | **~$41.6B** (€32.6B) annual revenue (SAP, FY 2025) |
+| **[Plex Smart Manufacturing Platform (by Rockwell Automation)](https://plex.com)** | Cloud-native Manufacturing Execution System (MES) and ERP uniting real-time machine-level PLC integration, quality management (QMS), inventory tracking, and financials. | **~$500/user/mo** (estimated starting tier; also offered via plant/site-based enterprise subscriptions) | **No self-service free trial or free tier** (custom guided demos & scoped sandbox access via Rockwell Automation) | **$8.99B** annual revenue (Rockwell Automation, FY 2026) |
+| **[Sage X3](https://sage.com)** | Enterprise ERP engineered for process and discrete manufacturing, distribution, and supply chain management with multi-site, multi-currency, and batch/lot traceability capabilities. | **$100/user/mo** (cloud subscription; partner bundles typically start around $25,000/yr for 5 users) | **No public free trial or free tier** (guided demos & partner-led proof-of-concept sessions only) | **~$3.5B** (£2.78B) annual revenue (The Sage Group, FY 2026) |
+| **[Infor CloudSuite Industrial (SyteLine) & Distribution](https://infor.com)** | Purpose-built cloud ERP tailored for complex engineer-to-order (ETO) and configure-to-order (CTO) manufacturers and wholesale distributors. | **$150/user/mo** (cloud subscription; typically 3-year minimum contract) | **No free trial or free tier** (customized software demonstrations via Infor or certified partners) | **~$3.2B–$3.3B** est. annual revenue (Infor / Koch Industries) |
+| **[IFS Cloud](https://ifs.com)** | Composable enterprise ERP, Enterprise Asset Management (EAM), and Field Service Management (FSM) suite designed for aerospace, defense, energy, and heavy manufacturing. | **$100/user/mo** (blended entry rate; typically 50–100 user minimum, or asset-based pricing) | **No free trial, free tier, or self-service sandbox** (guided demos & scoping consultations only) | **~$1.85B** (€1.7B) annual revenue (IFS) |
+| **[Epicor Kinetic](https://epicor.com)** | Cloud ERP built specifically for make-to-order and discrete manufacturers featuring visual scheduling boards, MES shop-floor data collection, and CPQ product configurators. | **$100/user/mo** + **$1,500/mo base platform fee** (typically 10-user minimum) | **No self-service free trial or free tier** (guided product tours & live customized demos only) | **>$1.0B** ARR (Epicor) |
+| **[QAD Adaptive ERP](https://qad.com)** | Cloud manufacturing and supply chain ERP tailored for automotive, life sciences, consumer goods, and industrial manufacturers with global EDI and quality compliance. | **$150/user/mo** (standard cloud deployment; limited-access tiers from ~$90/user/mo; 10-user minimum) | **No free trial or free tier** (vendor-led or partner-led customized demonstrations only) | **~$400M–$500M** est. annual revenue (QAD Inc.) |
+| **[Acumatica Manufacturing & Distribution Edition](https://acumatica.com)** | Cloud-native ERP featuring integrated BOM/routing, MRP, production scheduling, barcoded warehouse management, and unlimited-user consumption pricing. | **~$2,218/mo** (consumption/resource-based bundle with **unlimited users**, billed annually) | **No public self-service free trial** (select partners offer **14-day** evaluation sandboxes & custom live demos) | **~$100M+** est. annual revenue; **$2B** valuation (Vista Equity Partners, May 2025) |
 
 
 
