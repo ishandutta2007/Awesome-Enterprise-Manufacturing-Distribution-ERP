@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Manufacturing-Distribution-ERP/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-Manufacturing-Distribution-ERP?style=flat-square" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Manufacturing-Distribution-ERP/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-Manufacturing-Distribution-ERP?style=flat-square" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Manufacturing-Distribution-ERP/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Enterprise-Manufacturing-Distribution-ERP?style=flat-square" alt="GitHub forks"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -57,67 +57,67 @@ The global **Manufacturing ERP software market** is estimated at **$40B–$50B**
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted descending by GitHub star count.*
+*Sorted descending by GitHub Stars_Count.*
 
-- **[Odoo Community Edition (odoo/odoo - MRP, Inventory & Purchase)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community Edition (odoo/odoo - MRP, Inventory & Purchase)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Comprehensive open-source modular business suite featuring visual Kanban work orders, multi-warehouse routing rules, barcode picking/packing, automated replenishment, and integrated accounting.
 
-- **[ERPNext (rappe/erpnext - Manufacturing, Stock & Buying/Selling)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (rappe/erpnext - Manufacturing, Stock & Buying/Selling)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Flagship open-source enterprise ERP offering multi-level BOMs, workstation routing, production planning (MRP), subcontracting, batch/serial inventory tracking, quality inspections, and double-entry cost accounting.
 
 - **[Node-RED (
-ode-red/node-red - Shop-Floor IIoT Wiring)](https://github.com/node-red/node-red)** [![GitHub stars](https://img.shields.io/github/stars/node-red/node-red?style=social&color=white)](https://github.com/node-red/node-red/stargazers)  
+ode-red/node-red - Shop-Floor IIoT Wiring)](https://github.com/node-red/node-red)** [![GitHub_Stars](https://img.shields.io/github/stars/node-red/node-red?style=social&color=white)](https://github.com/node-red/node-red/stargazers)  
   Open-source low-code event-driven programming tool connecting factory floor sensors, barcode scanners, weighbridges, and MQTT brokers to ERP APIs.
 
-- **[ThingsBoard Community Edition (	hingsboard/thingsboard)](https://github.com/thingsboard/thingsboard)** [![GitHub stars](https://img.shields.io/github/stars/thingsboard/thingsboard?style=social&color=white)](https://github.com/thingsboard/thingsboard/stargazers)  
+- **[ThingsBoard Community Edition (	hingsboard/thingsboard)](https://github.com/thingsboard/thingsboard)** [![GitHub_Stars](https://img.shields.io/github/stars/thingsboard/thingsboard?style=social&color=white)](https://github.com/thingsboard/thingsboard/stargazers)  
   Comprehensive open-source IoT platform used in smart factories for real-time OEE (Overall Equipment Effectiveness) monitoring, predictive maintenance alerts, and shop-floor dashboards.
 
-- **[Snipe-IT (grokability/snipe-it)](https://github.com/grokability/snipe-it)** [![GitHub stars](https://img.shields.io/github/stars/grokability/snipe-it?style=social&color=white)](https://github.com/grokability/snipe-it/stargazers)  
+- **[Snipe-IT (grokability/snipe-it)](https://github.com/grokability/snipe-it)** [![GitHub_Stars](https://img.shields.io/github/stars/grokability/snipe-it?style=social&color=white)](https://github.com/grokability/snipe-it/stargazers)  
   Industry-standard open-source asset and tool tracking system useful for managing factory floor tools, calibrated test equipment, maintenance schedules, and consumables.
 
-- **[Akaunting (kaunting/akaunting)](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting (kaunting/akaunting)](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   Open-source online accounting and inventory management platform with double-entry bookkeeping, vendor/purchase order tracking, and modular ERP extensions.
 
-- **[OSRM (Project-OSRM/osrm-backend)](https://github.com/Project-OSRM/osrm-backend)** [![GitHub stars](https://img.shields.io/github/stars/Project-OSRM/osrm-backend?style=social&color=white)](https://github.com/Project-OSRM/osrm-backend/stargazers)  
+- **[OSRM (Project-OSRM/osrm-backend)](https://github.com/Project-OSRM/osrm-backend)** [![GitHub_Stars](https://img.shields.io/github/stars/Project-OSRM/osrm-backend?style=social&color=white)](https://github.com/Project-OSRM/osrm-backend/stargazers)  
   High-performance open-source routing engine written in C++ solving large-scale distribution fleet dispatch and delivery scheduling.
 
-- **[InvenTree (inventree/InvenTree)](https://github.com/inventree/InvenTree)** [![GitHub stars](https://img.shields.io/github/stars/inventree/InvenTree?style=social&color=white)](https://github.com/inventree/InvenTree/stargazers)  
+- **[InvenTree (inventree/InvenTree)](https://github.com/inventree/InvenTree)** [![GitHub_Stars](https://img.shields.io/github/stars/inventree/InvenTree?style=social&color=white)](https://github.com/inventree/InvenTree/stargazers)  
   Modern, developer-friendly open-source Inventory Management System built on Python/Django providing low-level part tracking, multi-level BOM management, supplier pricing, barcode scanning, and REST APIs.
 
-- **[Dolibarr ERP & CRM (Dolibarr/dolibarr)](https://github.com/Dolibarr/dolibarr)** [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
+- **[Dolibarr ERP & CRM (Dolibarr/dolibarr)](https://github.com/Dolibarr/dolibarr)** [![GitHub_Stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
   Accessible, modular open-source ERP suite supporting Bills of Materials (BOM), Manufacturing Orders (MO), multi-warehouse stock movements, batch/serial tracking, purchasing, and invoicing.
 
-- **[metasfresh (metasfresh/metasfresh)](https://github.com/metasfresh/metasfresh)** [![GitHub stars](https://img.shields.io/github/stars/metasfresh/metasfresh?style=social&color=white)](https://github.com/metasfresh/metasfresh/stargazers)  
+- **[metasfresh (metasfresh/metasfresh)](https://github.com/metasfresh/metasfresh)** [![GitHub_Stars](https://img.shields.io/github/stars/metasfresh/metasfresh?style=social&color=white)](https://github.com/metasfresh/metasfresh/stargazers)  
   Open-source ERP built for small and medium-sized manufacturing and wholesale distribution companies with BOMs, MRP, EDI, and automated warehouse workflows.
 
-- **[VROOM (VROOM-Project/vroom)](https://github.com/VROOM-Project/vroom)** [![GitHub stars](https://img.shields.io/github/stars/VROOM-Project/vroom?style=social&color=white)](https://github.com/VROOM-Project/vroom/stargazers)  
+- **[VROOM (VROOM-Project/vroom)](https://github.com/VROOM-Project/vroom)** [![GitHub_Stars](https://img.shields.io/github/stars/VROOM-Project/vroom?style=social&color=white)](https://github.com/VROOM-Project/vroom/stargazers)  
   Open-source vehicle-routing optimization engine solving multi-stop distribution fleet dispatch, capacity constraints, and delivery time windows.
 
-- **[Part-DB (part-db/Part-DB-symfony)](https://github.com/part-db/Part-DB-symfony)** [![GitHub stars](https://img.shields.io/github/stars/part-db/Part-DB-symfony?style=social&color=white)](https://github.com/part-db/Part-DB-symfony/stargazers)  
+- **[Part-DB (part-db/Part-DB-symfony)](https://github.com/part-db/Part-DB-symfony)** [![GitHub_Stars](https://img.shields.io/github/stars/part-db/Part-DB-symfony?style=social&color=white)](https://github.com/part-db/Part-DB-symfony/stargazers)  
   Open-source electronic components and manufacturing parts inventory system supporting storage locations, datasheets, footprints, and supplier order lists.
 
-- **[Apache PLC4X (pache/plc4x)](https://github.com/apache/plc4x)** [![GitHub stars](https://img.shields.io/github/stars/apache/plc4x?style=social&color=white)](https://github.com/apache/plc4x/stargazers)  
+- **[Apache PLC4X (pache/plc4x)](https://github.com/apache/plc4x)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/plc4x?style=social&color=white)](https://github.com/apache/plc4x/stargazers)  
   Universal open-source industrial IoT adapter library for communicating with factory PLCs (Siemens S7, Modbus, OPC-UA, EtherNet/IP) without proprietary drivers.
 
-- **[EdgeX Foundry (edgexfoundry/edgex-go)](https://github.com/edgexfoundry/edgex-go)** [![GitHub stars](https://img.shields.io/github/stars/edgexfoundry/edgex-go?style=social&color=white)](https://github.com/edgexfoundry/edgex-go/stargazers)  
+- **[EdgeX Foundry (edgexfoundry/edgex-go)](https://github.com/edgexfoundry/edgex-go)** [![GitHub_Stars](https://img.shields.io/github/stars/edgexfoundry/edgex-go?style=social&color=white)](https://github.com/edgexfoundry/edgex-go/stargazers)  
   Linux Foundation open-source industrial edge interoperability framework connecting shop-floor devices, sensors, and MES/ERP backends.
 
-- **[Apache OFBiz (pache/ofbiz-framework)](https://github.com/apache/ofbiz-framework)** [![GitHub stars](https://img.shields.io/github/stars/apache/ofbiz-framework?style=social&color=white)](https://github.com/apache/ofbiz-framework/stargazers)  
+- **[Apache OFBiz (pache/ofbiz-framework)](https://github.com/apache/ofbiz-framework)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/ofbiz-framework?style=social&color=white)](https://github.com/apache/ofbiz-framework/stargazers)  
   Mature Apache Foundation open-source enterprise resource planning framework providing built-in Manufacturing (BOM, routing, production runs, MRP), Warehouse/Facility management, Order Management, and General Ledger.
 
-- **[OpenBoxes (openboxes/openboxes)](https://github.com/openboxes/openboxes)** [![GitHub stars](https://img.shields.io/github/stars/openboxes/openboxes?style=social&color=white)](https://github.com/openboxes/openboxes/stargazers)  
+- **[OpenBoxes (openboxes/openboxes)](https://github.com/openboxes/openboxes)** [![GitHub_Stars](https://img.shields.io/github/stars/openboxes/openboxes?style=social&color=white)](https://github.com/openboxes/openboxes/stargazers)  
   Open-source supply chain and warehouse management system (WMS) designed for multi-site inventory tracking, lot/expiration management, and purchase/shipment fulfillment.
 
-- **[iDempiere (idempiere/idempiere)](https://github.com/idempiere/idempiere)** [![GitHub stars](https://img.shields.io/github/stars/idempiere/idempiere?style=social&color=white)](https://github.com/idempiere/idempiere/stargazers)  
+- **[iDempiere (idempiere/idempiere)](https://github.com/idempiere/idempiere)** [![GitHub_Stars](https://img.shields.io/github/stars/idempiere/idempiere?style=social&color=white)](https://github.com/idempiere/idempiere/stargazers)  
   Enterprise-grade open-source ERP, CRM, and Supply Chain Management platform (descendant of Compiere/ADempiere) with Libero Manufacturing (BOM, MRP, workflows), multi-warehouse WMS, and OSGi extensibility.
 
-- **[DocDokuPLM (docdoku/docdoku-plm)](https://github.com/docdoku/docdoku-plm)** [![GitHub stars](https://img.shields.io/github/stars/docdoku/docdoku-plm?style=social&color=white)](https://github.com/docdoku/docdoku-plm/stargazers)  
+- **[DocDokuPLM (docdoku/docdoku-plm)](https://github.com/docdoku/docdoku-plm)** [![GitHub_Stars](https://img.shields.io/github/stars/docdoku/docdoku-plm?style=social&color=white)](https://github.com/docdoku/docdoku-plm/stargazers)  
   Open-source Product Lifecycle Management (PLM) platform for managing engineering BOMs, CAD/3D assemblies, document revisions, and change workflows.
 
-- **[Tryton (	ryton/tryton)](https://github.com/tryton/tryton)** [![GitHub stars](https://img.shields.io/github/stars/tryton/tryton?style=social&color=white)](https://github.com/tryton/tryton/stargazers)  
+- **[Tryton (	ryton/tryton)](https://github.com/tryton/tryton)** [![GitHub_Stars](https://img.shields.io/github/stars/tryton/tryton?style=social&color=white)](https://github.com/tryton/tryton/stargazers)  
   Modular, three-tier open-source enterprise business platform written in Python offering production BOMs, supply chain forecasting, multi-location stock moves, lot traceability, and strict double-entry accounting.
 
-- **[bots (ots-edi/bots)](https://github.com/bots-edi/bots)** [![GitHub stars](https://img.shields.io/github/stars/bots-edi/bots?style=social&color=white)](https://github.com/bots-edi/bots/stargazers)  
+- **[bots (ots-edi/bots)](https://github.com/bots-edi/bots)** [![GitHub_Stars](https://img.shields.io/github/stars/bots-edi/bots?style=social&color=white)](https://github.com/bots-edi/bots/stargazers)  
   Open-source EDI (Electronic Data Interchange) translator supporting EDIFACT, ANSI X12, and Tradacoms messages to automate purchase orders (850) and advance ship notices (856) with retail and automotive partners.
 
 ## ⭐ Star History
